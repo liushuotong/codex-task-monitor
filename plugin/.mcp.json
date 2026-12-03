@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "task-monitor": {
+      "command": "node",
+      "args": [
+        "./server.cjs"
+      ],
+      "cwd": "."
+    }
+  }
+}

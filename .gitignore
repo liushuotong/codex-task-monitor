@@ -1,0 +1,8 @@
+node_modules/
+__pycache__/
+.DS_Store
+tasks.d/
+platforms.json
+last-readings.json
+.last-readings.json
+.env*

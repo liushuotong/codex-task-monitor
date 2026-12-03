@@ -1,0 +1,11 @@
+{
+  "name": "task-monitor",
+  "version": "1.0.1",
+  "description": "按服务器或电脑查看任务进度，并用轻量模型检查。",
+  "mcpServers": "./.mcp.json",
+  "interface": {
+    "displayName": "运算任务",
+    "shortDescription": "按平台查看任务百分比",
+    "category": "Productivity"
+  }
+}

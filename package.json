@@ -1,0 +1,19 @@
+{
+  "name": "codex-task-monitor",
+  "version": "1.0.1",
+  "description": "A device-grouped compute progress monitor for Codex",
+  "scripts": {
+    "build": "node build.mjs"
+  },
+  "keywords": [],
+  "author": "",
+  "type": "commonjs",
+  "dependencies": {
+    "@modelcontextprotocol/ext-apps": "^2.0.4",
+    "@modelcontextprotocol/sdk": "^1.32.2",
+    "esbuild": "^0.28.2",
+    "zod": "^4.6.7"
+  },
+  "private": true,
+  "license": "MIT"
+}
