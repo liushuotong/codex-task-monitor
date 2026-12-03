@@ -68,6 +68,6 @@ Slurm 自动发现当前账号排队和运行中的作业。已观察到的作�
 python3 plugin/server.py
 ```
 
-默认地址为 http://127.0.0.1:8765。可通过 TASK_MONITOR_PORT 修改浏览器模式端口。TASK_MONITOR_HOME 可指定配置与缓存目录。插件模式会自动选取本机空闲端口，MCP 进程退出时关闭对应的后端。
+启动后，在运行服务的电脑上打开[本机面板](http://127.0.0.1:8765/)。默认端口为 8765。可通过 `TASK_MONITOR_PORT` 指定端口，通过 `TASK_MONITOR_HOME` 指定配置与缓存目录。插件模式会自动选取本机空闲端口，MCP 进程退出时关闭对应的后端。
 
 修改 JavaScript 源码后运行 npm ci 和 npm run build，提交生成的插件文件。安装包使用 MIT 许可证，第三方依赖的许可证见 [THIRD_PARTY_NOTICES.txt](plugin/THIRD_PARTY_NOTICES.txt)。
